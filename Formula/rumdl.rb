@@ -17,23 +17,23 @@ class Rumdl < Formula
   # Platform-specific downloads
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/rvben/rumdl/releases/download/v0.3.9/rumdl-v0.3.9-x86_64-apple-darwin.tar.gz"
-      sha256 "6907f6dc8d44ac8ace3fe1b86f81273f9d88375a3052d68f696d89b780e9b1bd"
+      url "https://github.com/rvben/rumdl/releases/download/v0.3.10/rumdl-v0.3.10-x86_64-apple-darwin.tar.gz"
+      sha256 "c454cfb398a05afd7485b6651040fbc92c1583b2a8c8f4f42b073aef7c4bc8f1"
     elsif Hardware::CPU.arm?
-      url "https://github.com/rvben/rumdl/releases/download/v0.3.9/rumdl-v0.3.9-aarch64-apple-darwin.tar.gz"
-      sha256 "132659da4d95582b5748ae343eee8c3edbad3a4c8d7d739377b80e3ad319d6ee"
+      url "https://github.com/rvben/rumdl/releases/download/v0.3.10/rumdl-v0.3.10-aarch64-apple-darwin.tar.gz"
+      sha256 "cc4980510625d9e676aa54608f0fdb3f50a157b7791cf4cef64994b11646bbe5"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
       # Use static musl binaries for better portability on Linux
-      url "https://github.com/rvben/rumdl/releases/download/v0.3.9/rumdl-v0.3.9-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "9fc3b8740f62fa6b4e23deebe12e63c2db3556df5f90747b3bd8c94ce051c026"
+      url "https://github.com/rvben/rumdl/releases/download/v0.3.10/rumdl-v0.3.10-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "ecd0a42518ccf38943d5f80db6e866954b5bd64780d4651eda1a9c731ae6fdc8"
     elsif Hardware::CPU.arm?
       # Use static musl binaries for better portability on Linux
-      url "https://github.com/rvben/rumdl/releases/download/v0.3.9/rumdl-v0.3.9-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "2313b8b4aa04def6f04acb632bb47e979d5be56f372b40bcbace408e98385122"
+      url "https://github.com/rvben/rumdl/releases/download/v0.3.10/rumdl-v0.3.10-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "94c1cd32b52a44a52346a21661bb869dd2386f226b37c50c4ec7f19dfe1d182c"
     end
   end
 
